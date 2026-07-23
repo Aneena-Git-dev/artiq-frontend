@@ -5,7 +5,7 @@
 
 /* Hero background with text overlay */
 .about-hero-bg {
-  background-image: url('src/assets/images/breadcrumb.webp'); /* Replace with your actual image path */
+  background-image: url('/images/breadcrumb.webp'); /* Replace with your actual image path */
   background-size: cover;
   background-position: center;
   height: 100vh;
@@ -70,7 +70,7 @@
 
 /* Full Background Section for Video Placeholder */
 /* .about-fullbg-section {
-  background-image: url('src/assets/images/breadcrumb01.webp'); 
+  background-image: url('/images/breadcrumb01.webp'); 
   background-size: cover;
   background-position: center;
   height: 80vh;

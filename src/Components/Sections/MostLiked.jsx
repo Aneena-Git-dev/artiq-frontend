@@ -7,9 +7,9 @@ const MostLiked = () => {
   const { cartItems, setCartItems, wishlistItems, setWishlistItems } = useContext(GlobalContext);
 
   const likedArtworks = [
-    { id: 301, image: 'src/assets/images/Shop04_600x.webp', title: 'Ethereal Glow', price: 170 },
-    { id: 302, image: 'src/assets/images/Shop06_600x.webp', title: 'Celestial Dance', price: 200 },
-    { id: 303, image: 'src/assets/images/Shop07_600x.webp', title: 'Celestial Dance', price: 200 }
+    { id: 301, image: '/images/Shop04_600x.webp', title: 'Ethereal Glow', price: 170 },
+    { id: 302, image: '/images/Shop06_600x.webp', title: 'Celestial Dance', price: 200 },
+    { id: 303, image: '/images/Shop07_600x.webp', title: 'Celestial Dance', price: 200 }
   ];
 
   const addToCart = (art) => {

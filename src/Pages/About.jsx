@@ -25,7 +25,7 @@ const About = () => {
       {/* Staggered Content Sections */}
       <div className="about-staggered container">
         <div className="about-row" data-aos="fade-right">
-          <img src="src/assets/images/grid01.webp" alt="Artist 1" className="about-img-staggered" />
+          <img src="/images/grid01.webp" alt="Artist 1" className="about-img-staggered" />
           <div className="about-text">
             <h2>Connecting Artists Globally</h2>
             <p>We provide a platform for artists across the world to showcase their talents and build a strong community of digital creators.</p>
@@ -33,7 +33,7 @@ const About = () => {
         </div>
 
         <div className="about-row reverse" data-aos="fade-left">
-          <img src="src/assets/images/grid02.webp" alt="Artist 2" className="about-img-staggered" />
+          <img src="/images/grid02.webp" alt="Artist 2" className="about-img-staggered" />
           <div className="about-text">
             <h2>Innovation Through Digital Art</h2>
             <p>We embrace technology and creativity to redefine how art is created, viewed, and appreciated.</p>
@@ -59,7 +59,7 @@ const About = () => {
       {/* Final Image & Points Section */}
       <div className="about-final container" data-aos="fade-up">
         <div className="about-final-inner">
-          <img src="src/assets/images/grid03.webp" alt="Creative Process" className="about-final-img" />
+          <img src="/images/grid03.webp" alt="Creative Process" className="about-final-img" />
           <div className="about-final-text">
             <h2>Why Artiq?</h2>
             <p>Here are some reasons artists love our platform:</p>

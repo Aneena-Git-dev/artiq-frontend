@@ -7,9 +7,9 @@ const Trending = () => {
   const { cartItems, setCartItems, wishlistItems, setWishlistItems } = useContext(GlobalContext);
 
   const trendingArtworks = [
-    { id: 201, image: 'src/assets/images/Shop14_600x.webp', title: 'Urban Pop', price: 130 },
-    { id: 202, image: 'src/assets/images/Shop01_600x.webp', title: 'Color Burst', price: 150 },
-    { id: 203, image: 'src/assets/images/Shop02_600x.webp', title: 'Color Burst', price: 150 },
+    { id: 201, image: '/images/Shop14_600x.webp', title: 'Urban Pop', price: 130 },
+    { id: 202, image: '/images/Shop01_600x.webp', title: 'Color Burst', price: 150 },
+    { id: 203, image: '/images/Shop02_600x.webp', title: 'Color Burst', price: 150 },
   ];
 
   const addToCart = (art) => {

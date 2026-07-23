@@ -42,7 +42,7 @@ const Home = () => {
           <Col xs={12} md={6} lg={5} className="position-relative">
             <a href="/collections/best-sellings">
               <img
-                src="src/assets/images/grid01_f082623b-bb96-43a2-811f-854fbc047902.webp"
+                src="/images/grid01_f082623b-bb96-43a2-811f-854fbc047902.webp"
                 alt="The modern art gallery"
                 className="img-fluid rounded w-100"
                 style={{ maxHeight: '500px', objectFit: 'cover' }}
@@ -57,7 +57,7 @@ const Home = () => {
           <Col xs={12} md={6} lg={5} className="position-relative">
             <a href="/collections/new-arrival">
               <img
-                src="src/assets/images/grid02_ec44ff22-74ff-403d-9ae0-f13f2413d84a.webp"
+                src="/images/grid02_ec44ff22-74ff-403d-9ae0-f13f2413d84a.webp"
                 alt="Famous artist paintings"
                 className="img-fluid rounded w-100"
                 style={{ maxHeight: '400px', objectFit: 'cover' }}
@@ -72,7 +72,7 @@ const Home = () => {
           <Row className="align-items-center staggered-row mb-5">
             <Col md={6}>
               <img
-                src="src/assets/images/grid03_031ab2db-9576-4660-b395-16aae2b0d385.webp"
+                src="/images/grid03_031ab2db-9576-4660-b395-16aae2b0d385.webp"
                 alt="Digital Art"
                 className="img-fluid rounded w-100"
                 style={{ maxHeight: '450px', objectFit: 'cover' }}
@@ -92,7 +92,7 @@ const Home = () => {
             </Col>
             <Col md={6}>
               <img
-                src="src/assets/images/grid04.webp"
+                src="/images/grid04.webp"
                 alt="Creative Art"
                 className="img-fluid rounded w-100"
                 style={{ maxHeight: '400px', objectFit: 'cover' }}
@@ -104,7 +104,7 @@ const Home = () => {
           <Row className="align-items-center staggered-row mb-5">
             <Col md={6}>
               <img
-                src="src/assets/images/grid05_9c76563b-22d5-4f80-bbd1-1aa9ed68b7b6.webp"
+                src="/images/grid05_9c76563b-22d5-4f80-bbd1-1aa9ed68b7b6.webp"
                 alt="Modern Art"
                 className="img-fluid rounded "
                 style={{ height: '500px', objectFit: 'cover' }}
@@ -124,7 +124,7 @@ const Home = () => {
             </Col>
             <Col md={6}>
               <img
-                src="src/assets/images/grid06.webp"
+                src="/images/grid06.webp"
                 alt="Modern Paintings"
                 className="img-fluid rounded"
                 style={{ height: '500px', objectFit: 'cover' }}
@@ -146,7 +146,7 @@ const Home = () => {
             {[1, 2, 3].map((num) => (
               <Col key={num} xs={12} md={4} className="animated-image">
                 <img
-                  src={`src/assets/images/blog0${num}.webp`}
+                  src={`/images/blog0${num}.webp`}
                   alt={`Inspiring Art ${num}`}
                   className="img-fluid rounded w-100"
                   style={{ height: '400px', objectFit: 'cover' }}

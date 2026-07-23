@@ -7,9 +7,9 @@ const BestSeller = () => {
   const { cartItems, setCartItems, wishlistItems, setWishlistItems } = useContext(GlobalContext);
 
   const bestSellers = [
-    { id: 101, image: 'src/assets/images/Shop10_600x.webp', title: 'Golden Horizon', price: 180, size: '24x36', description: 'A stunning golden sunset.' },
-    { id: 102, image: 'src/assets/images/Shop12_600x.webp', title: 'Mystic Falls', price: 210, size: '30x40', description: 'Mystical waterfall and fog.' },
-    { id: 103, image: 'src/assets/images/Shop13_600x.webp', title: 'Mystic Falls', price: 210, size: '30x40', description: 'Mystical waterfall and fog.' }
+    { id: 101, image: '/images/Shop10_600x.webp', title: 'Golden Horizon', price: 180, size: '24x36', description: 'A stunning golden sunset.' },
+    { id: 102, image: '/images/Shop12_600x.webp', title: 'Mystic Falls', price: 210, size: '30x40', description: 'Mystical waterfall and fog.' },
+    { id: 103, image: '/images/Shop13_600x.webp', title: 'Mystic Falls', price: 210, size: '30x40', description: 'Mystical waterfall and fog.' }
   ];
 
   const addToCart = (art) => {

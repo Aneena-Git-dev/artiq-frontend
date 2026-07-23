@@ -32,7 +32,7 @@ function Footer() {
           {/* Scroll to top image */}
           <div className="scroll-to-top" onClick={scrollToTop}>
             <img
-              src="src/assets/images/scrolltop.webp"
+              src="/images/scrolltop.webp"
               alt="Scroll to top"
               className="scroll-img"
             />
