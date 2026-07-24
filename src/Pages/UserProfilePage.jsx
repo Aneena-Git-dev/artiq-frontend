@@ -191,14 +191,14 @@ useEffect(() => {
     );
   }
 
-  const profileImgUrl =
-    previewProfileImage
-      ? URL.createObjectURL(previewProfileImage)
-      : userProfile.profileImage
-      ? userProfile.profileImage.startsWith("http")
-        ? userProfile.profileImage
-        : `http://localhost:4000${userProfile.profileImage}`
-      : "https://via.placeholder.com/150";
+const profileImgUrl =
+  previewProfileImage
+    ? URL.createObjectURL(previewProfileImage)
+    : userProfile.profileImage
+    ? userProfile.profileImage.startsWith("http")
+      ? userProfile.profileImage
+      : `${import.meta.env.VITE_API_URL}${userProfile.profileImage}`
+    : "https://via.placeholder.com/150";
 
   return (
     <div className="container my-5">
@@ -323,7 +323,9 @@ useEffect(() => {
    {uploadedArtworks && uploadedArtworks.length > 0 ? (
   uploadedArtworks.map((art) => {
 
-              const artUrl = art.image.startsWith("http") ? art.image : `http://localhost:4000${art.image}`;
+const artUrl = art.image.startsWith("http")
+  ? art.image
+  : `${import.meta.env.VITE_API_URL}${art.image}`;
               return (
                 <div key={art._id} className="text-center border p-2" style={{ borderRadius: "8px" }}>
                   <img

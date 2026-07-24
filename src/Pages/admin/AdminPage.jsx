@@ -25,15 +25,12 @@ const AdminPage = () => {
 
   useEffect(() => {
     const fetchStats = async () => {
-      try {
-        const token = localStorage.getItem("token"); // make sure login saves this
-        const { data } = await axios.get("http://localhost:4000/api/admin/stats", {
-          headers: { Authorization: `Bearer ${token}` },
-        });
-        setStats(data);
-      } catch (err) {
-        console.error("Error fetching stats:", err);
-      }
+    try {
+  const { data } = await api.get("/admin/stats");
+  setStats(data);
+} catch (err) {
+  console.error("Error fetching stats:", err);
+}
     };
     fetchStats();
   }, []);

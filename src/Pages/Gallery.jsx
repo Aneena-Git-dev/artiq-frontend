@@ -33,26 +33,29 @@ const Gallery = () => {
   const navigate = useNavigate();
 
   // ================= Fetch Backend Uploaded Artworks =================
-  useEffect(() => {
-    const fetchBackendArtworks = async () => {
-      try {
-        const response = await api.get("/artworks");
-        const artworks = response.data.items.map((art) => ({
-          id: art._id,
-          title: art.title,
-          image: `http://localhost:4000${art.image}`,
-          price: art.price,
-          description: art.description,
-          uploadedBy: art.uploadedBy?.username || "Unknown",
-          type: "uploaded",
-        }));
-        setUploadedArtworks(artworks);
-      } catch (err) {
-        console.error("Error fetching backend artworks:", err);
-      }
-    };
-    fetchBackendArtworks();
-  }, [setUploadedArtworks]);
+useEffect(() => {
+  const fetchBackendArtworks = async () => {
+    try {
+      const response = await api.get("/artworks");
+
+      const artworks = response.data.items.map((art) => ({
+        id: art._id,
+        title: art.title,
+        image: `${import.meta.env.VITE_API_URL}${art.image}`,
+        price: art.price,
+        description: art.description,
+        uploadedBy: art.uploadedBy?.username || "Unknown",
+        type: "uploaded",
+      }));
+
+      setUploadedArtworks(artworks);
+    } catch (err) {
+      console.error("Error fetching backend artworks:", err);
+    }
+  };
+
+  fetchBackendArtworks();
+}, [setUploadedArtworks]);
 
   // ================= Fetch Public Artworks =================
   useEffect(() => {

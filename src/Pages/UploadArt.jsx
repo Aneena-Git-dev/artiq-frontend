@@ -54,17 +54,17 @@ const UploadArt = () => {
 
       const uploaded = response.data;
 
-      const newArt = {
-        id: uploaded._id,
-        title: uploaded.title,
-        image: uploaded.image.startsWith("/uploads")
-          ? `http://localhost:4000${uploaded.image}`
-          : uploaded.image,
-        price: uploaded.price,
-        category: uploaded.category,
-        description: uploaded.description,
-        uploadedBy: user.username,
-      };
+const newArt = {
+  id: uploaded._id,
+  title: uploaded.title,
+  image: uploaded.image.startsWith("/uploads")
+    ? `${import.meta.env.VITE_API_URL}${uploaded.image}`
+    : uploaded.image,
+  price: uploaded.price,
+  category: uploaded.category,
+  description: uploaded.description,
+  uploadedBy: user.username,
+};
 
       setUploadedArtworks([newArt, ...uploadedArtworks]);
 
